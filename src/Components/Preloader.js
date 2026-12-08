@@ -1,7 +1,5 @@
-import { useState, useEffect } from 'react'
 
 const Preloader = ({ preloaderStage, loadingDelay }) => {
-    const [preloaderShown, setPreloaderShown] = useState(true)
     const quotes = [
         { quote: "I haven't failed. I've just found 10,000 ways that won't work.", author: "Thomas Edison" },
         { quote: "I'm not lazy, I'm just on energy-saving mode.", author: "Anonymous Developer" },
