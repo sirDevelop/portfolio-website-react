@@ -219,3 +219,11 @@ code {
 	color: #000;
 	transform: translateY(-2px);
 }
+.intro-list {
+	margin: 0;
+	padding-left: 1.1em;
+	text-align: left;
+}
+.intro-list li {
+	margin-bottom: 6px;
+}

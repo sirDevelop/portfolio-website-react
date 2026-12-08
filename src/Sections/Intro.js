@@ -48,14 +48,13 @@ const Intro = () => {
 									</div>
 								</div>
 								<div className="text-bold">
-									<p>
-										I'm a software engineer and math teacher.
-										I spent 3.5 years at Meta, IXL Learning and
-										Johnson &amp; Johnson, and now I teach contest
-										math and USACO at Art of Problem Solving and
-										build learning software. MIT 2018, Computer
-										Science with a minor in Math.
-									</p>
+<ul className="intro-list">
+										<li>Software engineer and math teacher</li>
+										<li>3.5 years at Meta, IXL Learning and Johnson &amp; Johnson</li>
+										<li>Teaching contest math and USACO at Art of Problem Solving</li>
+										<li>Building Kepler and Tsumego Dojo</li>
+										<li>MIT 2018, Computer Science with a minor in Math</li>
+									</ul>
 								</div>
 								<div id="corner-bl" className="corner" />
 								<div id="corner-br" className="corner" />
