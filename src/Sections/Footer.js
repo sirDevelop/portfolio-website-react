@@ -8,8 +8,8 @@ const Footer = () => {
 					<p>Ready for Something New</p>
 				</div>
 				<div className="slight-expand-on-hover">
-					<a target="_blank" href="https://github.com/sirDevelop">
-						Github
+					<a target="_blank" rel="noreferrer" href="https://github.com/sirDevelop">
+						GitHub
 					</a>
 				</div>
 			</h4>

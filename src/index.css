@@ -186,3 +186,36 @@ code {
 #ending{
   overflow-x: hidden;
 }
+.project-btn {
+	display: inline-block;
+	background: transparent;
+	border: 2px solid #ffd700;
+	color: #ffd700;
+	border-radius: 25px;
+	padding: 8px 20px;
+	text-decoration: none;
+	transition: all 0.3s ease;
+}
+.project-btn:hover,
+.project-btn:focus-visible {
+	background: linear-gradient(135deg, #ffd700, #ffed4e);
+	color: #000;
+	transform: translateY(-2px);
+	box-shadow: 0 5px 15px rgba(255, 215, 0, 0.4);
+}
+.contact-links a {
+	display: inline-block;
+	padding: 12px 25px;
+	border-radius: 25px;
+	border: 2px solid #ffd700;
+	color: #ffd700;
+	font-weight: 600;
+	text-decoration: none;
+	transition: all 0.3s ease;
+}
+.contact-links a:hover,
+.contact-links a:focus-visible {
+	background: linear-gradient(135deg, #ffd700, #d4af37);
+	color: #000;
+	transform: translateY(-2px);
+}

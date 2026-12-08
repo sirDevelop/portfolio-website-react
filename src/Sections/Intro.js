@@ -35,11 +35,12 @@ const Intro = () => {
 									<div className="linkedin">
 										<a
 											target="_blank"
+											rel="noreferrer"
 											href="https://www.linkedin.com/in/cwcw11/"
 										>
 											<img
 												src={LinkedIn}
-												alt=""
+												alt="LinkedIn"
 												height="40px"
 												width="40px"
 											/>
@@ -48,8 +49,12 @@ const Intro = () => {
 								</div>
 								<div className="text-bold">
 									<p>
-										I graduated MIT in 2018 with a major in
-										Computer Science and minor in Math.
+										I'm a software engineer and math teacher.
+										I spent 3.5 years at Meta, IXL Learning and
+										Johnson &amp; Johnson, and now I teach contest
+										math and USACO at Art of Problem Solving and
+										build learning software. MIT 2018, Computer
+										Science with a minor in Math.
 									</p>
 								</div>
 								<div id="corner-bl" className="corner" />

@@ -51,7 +51,6 @@ const Slider = () => {
 	])
 
 	const changeSlide = (active) => {
-		console.log(active)
 		setSlideShowImages([
 			...slideShowImages.map((val, i) => {
 				if (i === active) return { ...val, active: true }
@@ -71,7 +70,7 @@ const Slider = () => {
 							}`}
 							key={i}
 						>
-							<img id="profile_pic" src={image.src} alt="" />
+							<img id="profile_pic" src={image.src} alt={image.title} />
 						</div>
 					)
 				})}
