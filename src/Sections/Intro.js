@@ -51,7 +51,7 @@ const Intro = () => {
 <ul className="intro-list">
 										<li>Software engineer and math teacher</li>
 										<li>3.5 years at Meta, IXL Learning and Johnson &amp; Johnson</li>
-										<li>Teaching contest math and USACO at Art of Problem Solving</li>
+										<li>Teaching contest math at Art of Problem Solving and tutoring USACO on my own</li>
 										<li>Building Kepler and Tsumego Dojo</li>
 										<li>MIT 2018, Computer Science with a minor in Math</li>
 									</ul>

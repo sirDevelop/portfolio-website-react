@@ -4,7 +4,7 @@ import { Row, Col } from "react-bootstrap"
 
 const More = () => {
 	const experience = [
-		{ company: "Art of Problem Solving", role: "Math / Programming Instructor", dates: "2025 – present" },
+		{ company: "Art of Problem Solving", role: "Math Instructor", dates: "2025 – present" },
 		{ company: "IXL Learning (Rosetta Stone)", role: "Software Engineer", dates: "2024" },
 		{ company: "Meta", role: "Software Engineer, Business Privacy Engineering", dates: "2022 – 2023" },
 		{ company: "IXL Learning (Vocabulary.com)", role: "Software Engineer", dates: "2020 – 2022" },
