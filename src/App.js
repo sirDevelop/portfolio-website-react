@@ -12,6 +12,7 @@ const MainComponent = lazy(() => {
 	});
 });
 const Intro = lazy(() => import('./Sections/Intro'))
+const Featured = lazy(() => import('./Sections/Featured'))
 const More = lazy(() => import('./Sections/More'))
 // const Music = lazy(() => import('./Sections/Music')) // Temporarily disabled
 const PastProjects = lazy(() => import('./Sections/PastProjects'))
@@ -42,6 +43,7 @@ const App = () => {
 							element={
 								<>
 									<Intro />
+									<Featured />
 									<More />
 									{/* <Music /> */} {/* Temporarily disabled */}
 									<PastProjects />

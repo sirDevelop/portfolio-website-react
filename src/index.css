@@ -227,3 +227,100 @@ code {
 .intro-list li {
 	margin-bottom: 6px;
 }
+
+/* Featured products: Kepler and Tsumego Dojo */
+.featured-lead {
+	color: #d4af37;
+	margin: 0.25rem 0 1.5rem;
+}
+.featured-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1.5rem;
+	margin-bottom: 2rem;
+}
+.featured-card {
+	display: flex;
+	flex-direction: column;
+	border: 2px solid #d4af37;
+	border-radius: 12px;
+	background: #0a0a0a;
+	overflow: hidden;
+	transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.featured-card:hover {
+	transform: translateY(-4px);
+	box-shadow: 0 8px 24px rgba(255, 215, 0, 0.25);
+}
+.featured-shot {
+	display: block;
+	border-bottom: 1px solid #d4af37;
+	background: #fff;
+}
+.featured-shot img {
+	display: block;
+	width: 100%;
+	aspect-ratio: 16 / 10;
+	object-fit: cover;
+	object-position: top;
+}
+.featured-body {
+	display: flex;
+	flex-direction: column;
+	flex-grow: 1;
+	padding: 1.25rem 1.5rem 1.5rem;
+	text-align: left;
+}
+.featured-title {
+	margin: 0 0 0.25rem;
+	font-size: 1.75rem;
+}
+.featured-title a {
+	color: #ffd700;
+	text-decoration: none;
+}
+.featured-title a:hover {
+	text-decoration: underline;
+}
+.featured-tagline {
+	color: #fff;
+	font-weight: 600;
+	margin-bottom: 0.75rem;
+}
+.featured-points {
+	color: #e6e6e6;
+	padding-left: 1.2rem;
+	margin-bottom: 1rem;
+	flex-grow: 1;
+}
+.featured-points li {
+	margin-bottom: 0.4rem;
+}
+.featured-stack {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.4rem;
+	list-style: none;
+	padding: 0;
+	margin: 0 0 1.25rem;
+}
+.featured-stack li {
+	border: 1px solid #555;
+	border-radius: 999px;
+	padding: 2px 10px;
+	font-size: 0.8rem;
+	color: #d4af37;
+}
+.featured-btn {
+	align-self: flex-start;
+	font-weight: 600;
+}
+.intro-list a,
+.about-me p a {
+	color: #ffd700;
+}
+@media (max-width: 767px) {
+	.featured-grid {
+		grid-template-columns: 1fr;
+	}
+}

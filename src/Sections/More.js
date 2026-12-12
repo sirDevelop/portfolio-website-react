@@ -34,7 +34,7 @@ const More = () => {
 						</div>
 						<div >
 							<p>
-								I build learning software and teach competition math. My current projects are Kepler, an adaptive math platform my students use, and Tsumego Dojo, a Go puzzle trainer.
+								I build learning software and teach competition math. My current projects are <a target="_blank" rel="noreferrer" href="https://keplermath.com">Kepler</a>, an adaptive math platform my students use, and <a target="_blank" rel="noreferrer" href="https://tsumegodojo.com">Tsumego Dojo</a>, a Go puzzle trainer.
 							</p>
 							<br/>
 						</div>

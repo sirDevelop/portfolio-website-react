@@ -52,7 +52,7 @@ const Intro = () => {
 										<li>Software engineer and math teacher</li>
 										<li>3.5 years at Meta, IXL Learning and Johnson &amp; Johnson</li>
 										<li>Teaching contest math at Art of Problem Solving and tutoring USACO on my own</li>
-										<li>Building Kepler and Tsumego Dojo</li>
+										<li>Building <a href="https://keplermath.com" target="_blank" rel="noreferrer">Kepler</a> and <a href="https://tsumegodojo.com" target="_blank" rel="noreferrer">Tsumego Dojo</a></li>
 										<li>MIT 2018, Computer Science with a minor in Math</li>
 									</ul>
 								</div>
